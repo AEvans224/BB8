@@ -1,5 +1,6 @@
 # Dome servo control class for BB8
 
+#TODO: This servo might not be the dome head servo. It may be one of the more expensive ones, so figure that out first
 class Dome:
     def __init__(self, servo):
         self.servo = servo
