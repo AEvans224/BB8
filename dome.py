@@ -1,6 +1,5 @@
 # Dome servo control class for BB8
 
-#TODO: This servo might not be the dome head servo. It may be one of the more expensive ones, so figure that out first
 class Dome:
     def __init__(self, servo):
         self.servo = servo
@@ -15,4 +14,10 @@ class Dome:
             self.servo.angle = angle
         else:
             raise ValueError("Angle must be between 0 and 1800 degrees.")
-    
+
+ #TODO: Test what angle is actually left and right. The current values are just guesses based on the actuation range of 1800 degrees.   
+    def look_left(self):
+        self.servo.angle = 0  # Left position
+
+    def look_right(self):
+        self.servo.angle = 1800  # Right position
