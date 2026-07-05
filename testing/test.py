@@ -1,5 +1,5 @@
 #test script
-from dome import Dome
+from bb8.mechanisms.dome import Dome
 from adafruit_servokit import ServoKit
 
 kit = ServoKit(channels=16)
